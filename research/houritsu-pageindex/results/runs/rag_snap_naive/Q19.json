@@ -1,0 +1,33 @@
+{
+ "qid": "Q19",
+ "pipeline": "rag_snap_naive",
+ "type": "last_amending_law",
+ "law": "公益通報者保護法",
+ "gt": "令和二年法律第五十一号",
+ "ans": {
+  "law_num": "令和七年法律第六十二号"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0011411,
+ "tokens_in": 3814,
+ "tokens_out": 757,
+ "llm_latency_s": 7.7754621505737305,
+ "wall_s": 7.787092924118042,
+ "errors": [],
+ "retrieved": [
+  "R0:第一条",
+  "R1:第一条",
+  "R0:第十条",
+  "R3:第一条",
+  "R6:第十一条",
+  "R1:第十条",
+  "R6:第十三条",
+  "R6:第一条",
+  "R6:第十条",
+  "R4:第一条"
+ ],
+ "raw_last": "{\"law_num\": \"令和七年法律第六十二号\"}",
+ "model": "haiku"
+}

@@ -1,0 +1,28 @@
+{
+ "qid": "Q10",
+ "pipeline": "llm_only",
+ "type": "change_dates",
+ "law": "不正競争防止法",
+ "gt": [
+  "2024-04-01",
+  "2026-05-21"
+ ],
+ "ans": {
+  "dates": [
+   "2015-01-01",
+   "2019-07-01"
+  ]
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0011103,
+ "tokens_in": 1065,
+ "tokens_out": 1795,
+ "llm_latency_s": 12.854058027267456,
+ "wall_s": 12.85453724861145,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "```json\n{\"dates\": [\"2015-01-01\", \"2019-07-01\"]}\n```",
+ "model": "haiku"
+}

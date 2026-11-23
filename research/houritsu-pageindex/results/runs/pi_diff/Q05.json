@@ -1,0 +1,26 @@
+{
+ "qid": "Q05",
+ "pipeline": "pi_diff",
+ "type": "articles_changed_by",
+ "law": "個人情報保護法",
+ "gt": [
+  "第百三十二条"
+ ],
+ "ans": {
+  "articles": [
+   "第百三十二条"
+  ]
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0022311,
+ "tokens_in": 10004,
+ "tokens_out": 461,
+ "llm_latency_s": 11.121409177780151,
+ "wall_s": 11.122409343719482,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"articles\":[\"第百三十二条\"]}}",
+ "model": "haiku"
+}

@@ -1,0 +1,35 @@
+{
+ "qid": "Q20",
+ "pipeline": "rag_snap_naive",
+ "type": "articles_changed_by",
+ "law": "公益通報者保護法",
+ "gt": [
+  "第二条"
+ ],
+ "ans": {
+  "articles": []
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0015503000000000001,
+ "tokens_in": 4840,
+ "tokens_out": 1165,
+ "llm_latency_s": 9.634938716888428,
+ "wall_s": 9.643812894821167,
+ "errors": [],
+ "retrieved": [
+  "R4:第六条",
+  "R3:第六条",
+  "R5:第八条",
+  "R4:第一条",
+  "R4:第五条",
+  "R5:第六条",
+  "R5:第五条",
+  "R2:第六条",
+  "R3:第一条",
+  "R5:第十三条"
+ ],
+ "raw_last": "{\"articles\": []}",
+ "model": "haiku"
+}

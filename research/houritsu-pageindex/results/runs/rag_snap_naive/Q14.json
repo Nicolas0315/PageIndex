@@ -1,0 +1,33 @@
+{
+ "qid": "Q14",
+ "pipeline": "rag_snap_naive",
+ "type": "phrase_introduced",
+ "law": "不正競争防止法",
+ "gt": "2019-07-01",
+ "ans": {
+  "date": "2025-07-22"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0024392000000000003,
+ "tokens_in": 11187,
+ "tokens_out": 404,
+ "llm_latency_s": 5.9785380363464355,
+ "wall_s": 5.98818302154541,
+ "errors": [],
+ "retrieved": [
+  "R1:第四十条",
+  "R1:第一条",
+  "R1:第二条",
+  "R1:第三十一条",
+  "R3:第四十条",
+  "R0:第四十条",
+  "R1:第十九条の二",
+  "R1:第二十一条",
+  "R14:第七条",
+  "R0:第二条"
+ ],
+ "raw_last": "{\"date\": \"2025-07-22\"}",
+ "model": "haiku"
+}

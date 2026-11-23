@@ -1,0 +1,36 @@
+{
+ "qid": "Q02",
+ "pipeline": "rag_snap_naive",
+ "type": "change_dates",
+ "law": "個人情報保護法",
+ "gt": [
+  "2023-04-01",
+  "2026-11-02"
+ ],
+ "ans": {
+  "dates": []
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0020027,
+ "tokens_in": 8897,
+ "tokens_out": 447,
+ "llm_latency_s": 6.80016303062439,
+ "wall_s": 6.980712890625,
+ "errors": [],
+ "retrieved": [
+  "R9:第四十二条",
+  "R10:第百十六条",
+  "R14:第百十六条",
+  "R9:第四十九条の二",
+  "R13:第百十六条",
+  "R14:第百四十五条",
+  "R10:第百四十五条",
+  "R12:第百十六条",
+  "R11:第百十六条",
+  "R13:第百六条"
+ ],
+ "raw_last": "{\"dates\": []}",
+ "model": "haiku"
+}

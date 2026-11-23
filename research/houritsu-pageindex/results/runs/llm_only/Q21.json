@@ -1,0 +1,22 @@
+{
+ "qid": "Q21",
+ "pipeline": "llm_only",
+ "type": "phrase_introduced",
+ "law": "公益通報者保護法",
+ "gt": "2022-06-01",
+ "ans": {
+  "date": "2022-06-01"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0006913,
+ "tokens_in": 1090,
+ "tokens_out": 947,
+ "llm_latency_s": 8.292234897613525,
+ "wall_s": 8.292390823364258,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"date\": \"2022-06-01\"}",
+ "model": "haiku"
+}

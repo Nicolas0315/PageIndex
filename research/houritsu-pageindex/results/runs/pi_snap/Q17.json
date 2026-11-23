@@ -1,0 +1,25 @@
+{
+ "qid": "Q17",
+ "pipeline": "pi_snap",
+ "type": "change_dates",
+ "law": "公益通報者保護法",
+ "gt": [
+  "2021-09-01",
+  "2022-06-01",
+  "2026-11-02"
+ ],
+ "ans": null,
+ "correct": false,
+ "f1": 0.0,
+ "reason": "no-json",
+ "n_calls": 1,
+ "cost_usd": 0.0005753,
+ "tokens_in": 2110,
+ "tokens_out": 307,
+ "llm_latency_s": 5.7035040855407715,
+ "wall_s": 5.70392918586731,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "\n<invoke name=\"read\">\n<parameter name=\"action\">read</parameter>\n<parameter name=\"items\">[{\"rev\":0,\"article\":\"第二条\"},{\"rev\":1,\"article\":\"第二条\"},{\"rev\":2,\"article\":\"第二条\"},{\"rev\":3,\"article\":\"第二条\"},{\"rev\":4,\"article\":\"第二条\"},{\"rev\":5,\"article\":\"第二条\"},{\"rev\":6,\"article\":\"第二条\"},{\"rev\":7,\"article\":\"第二条\"},{\"rev\":8,\"article\":\"第二条\"}]</parameter>\n</invoke>\niことを受け取りました。",
+ "model": "haiku"
+}

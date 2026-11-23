@@ -1,0 +1,22 @@
+{
+ "qid": "Q16",
+ "pipeline": "llm_only",
+ "type": "article_added",
+ "law": "不正競争防止法",
+ "gt": "2026-05-21",
+ "ans": {
+  "date": "2012-01-01"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0010582999999999999,
+ "tokens_in": 1055,
+ "tokens_out": 1695,
+ "llm_latency_s": 13.314635992050171,
+ "wall_s": 13.314960956573486,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"date\": \"2012-01-01\"}",
+ "model": "haiku"
+}

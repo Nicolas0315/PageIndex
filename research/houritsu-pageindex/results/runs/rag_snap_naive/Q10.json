@@ -1,0 +1,36 @@
+{
+ "qid": "Q10",
+ "pipeline": "rag_snap_naive",
+ "type": "change_dates",
+ "law": "不正競争防止法",
+ "gt": [
+  "2024-04-01",
+  "2026-05-21"
+ ],
+ "ans": {
+  "dates": []
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0034357,
+ "tokens_in": 16597,
+ "tokens_out": 233,
+ "llm_latency_s": 5.963590145111084,
+ "wall_s": 5.9732606410980225,
+ "errors": [],
+ "retrieved": [
+  "R3:第十九条",
+  "R3:第二条",
+  "R2:第二十二条",
+  "R3:第二十二条",
+  "R3:第三十一条",
+  "R3:第十五条",
+  "R3:第一条",
+  "R6:第十九条",
+  "R11:第十九条",
+  "R2:第十九条"
+ ],
+ "raw_last": "{\"dates\": []}",
+ "model": "haiku"
+}

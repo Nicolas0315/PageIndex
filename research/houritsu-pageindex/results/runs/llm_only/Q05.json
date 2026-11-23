@@ -1,0 +1,24 @@
+{
+ "qid": "Q05",
+ "pipeline": "llm_only",
+ "type": "articles_changed_by",
+ "law": "個人情報保護法",
+ "gt": [
+  "第百三十二条"
+ ],
+ "ans": {
+  "articles": []
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0008366000000000001,
+ "tokens_in": 1129,
+ "tokens_out": 1222,
+ "llm_latency_s": 10.46310806274414,
+ "wall_s": 10.463370084762573,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "```json\n{\"articles\": []}\n```\n\n※ 確実な根拠がないため空配列としました。令和六年法律第四十六号が個人情報保護法の改正であること、および2025-04-01施行の改正の存在を、私の知識では確認できません。e-Gov法令検索で当該法律の附則と改正条文を確認してください。",
+ "model": "haiku"
+}

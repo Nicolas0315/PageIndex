@@ -1,0 +1,28 @@
+{
+ "qid": "Q09",
+ "pipeline": "pi_diff",
+ "type": "change_dates",
+ "law": "不正競争防止法",
+ "gt": [
+  "2019-07-01",
+  "2026-05-21"
+ ],
+ "ans": {
+  "dates": [
+   "2019-07-01",
+   "2026-05-21"
+  ]
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0006575,
+ "tokens_in": 2816,
+ "tokens_out": 189,
+ "llm_latency_s": 15.094641923904419,
+ "wall_s": 15.0953688621521,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"dates\": [\"2019-07-01\", \"2026-05-21\"]}}",
+ "model": "haiku"
+}

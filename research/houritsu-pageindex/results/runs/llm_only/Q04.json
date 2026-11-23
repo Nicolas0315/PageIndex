@@ -1,0 +1,22 @@
+{
+ "qid": "Q04",
+ "pipeline": "llm_only",
+ "type": "last_amending_law",
+ "law": "個人情報保護法",
+ "gt": "令和三年法律第三十七号",
+ "ans": {
+  "law_num": "令和三年法律第三十七号"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0007453,
+ "tokens_in": 1115,
+ "tokens_out": 1045,
+ "llm_latency_s": 9.651138067245483,
+ "wall_s": 9.651667833328247,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"law_num\": \"令和三年法律第三十七号\"}",
+ "model": "haiku"
+}

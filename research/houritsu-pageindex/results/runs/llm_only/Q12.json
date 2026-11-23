@@ -1,0 +1,22 @@
+{
+ "qid": "Q12",
+ "pipeline": "llm_only",
+ "type": "last_amending_law",
+ "law": "不正競争防止法",
+ "gt": "令和五年法律第五十一号",
+ "ans": {
+  "law_num": "令和五年法律第五十一号"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0007042999999999999,
+ "tokens_in": 1065,
+ "tokens_out": 983,
+ "llm_latency_s": 9.110641956329346,
+ "wall_s": 9.110934972763062,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"law_num\": \"令和五年法律第五十一号\"}",
+ "model": "haiku"
+}

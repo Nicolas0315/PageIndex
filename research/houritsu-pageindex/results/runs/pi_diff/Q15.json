@@ -1,0 +1,24 @@
+{
+ "qid": "Q15",
+ "pipeline": "pi_diff",
+ "type": "phrase_introduced",
+ "law": "不正競争防止法",
+ "gt": "2024-04-01",
+ "ans": {
+  "date": "2024-04-01"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 2,
+ "cost_usd": 0.0015022,
+ "tokens_in": 6113,
+ "tokens_out": 560,
+ "llm_latency_s": 12.057577848434448,
+ "wall_s": 12.058507680892944,
+ "errors": [],
+ "retrieved": [
+  "0038"
+ ],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"date\": \"2024-04-01\"}}",
+ "model": "haiku"
+}

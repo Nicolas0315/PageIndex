@@ -1,0 +1,22 @@
+{
+ "qid": "Q07",
+ "pipeline": "llm_only",
+ "type": "phrase_introduced",
+ "law": "個人情報保護法",
+ "gt": "2023-04-01",
+ "ans": {
+  "date": "2022-04-01"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0012328,
+ "tokens_in": 1140,
+ "tokens_out": 2010,
+ "llm_latency_s": 15.756608963012695,
+ "wall_s": 15.756957769393921,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"date\": \"2022-04-01\"}",
+ "model": "haiku"
+}

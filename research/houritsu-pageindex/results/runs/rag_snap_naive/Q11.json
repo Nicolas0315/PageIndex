@@ -1,0 +1,33 @@
+{
+ "qid": "Q11",
+ "pipeline": "rag_snap_naive",
+ "type": "change_count",
+ "law": "不正競争防止法",
+ "gt": 3,
+ "ans": {
+  "count": 3
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.005181,
+ "tokens_in": 22806,
+ "tokens_out": 1240,
+ "llm_latency_s": 9.949443817138672,
+ "wall_s": 9.959465980529785,
+ "errors": [],
+ "retrieved": [
+  "R16:第二条",
+  "R3:第二十三条",
+  "R3:第二条",
+  "R11:第十九条",
+  "R13:第十九条",
+  "R3:第十九条",
+  "R16:第十九条",
+  "R3:第二十二条",
+  "R3:第十五条",
+  "R3:第二十一条"
+ ],
+ "raw_last": "{\"count\": 3}",
+ "model": "haiku"
+}

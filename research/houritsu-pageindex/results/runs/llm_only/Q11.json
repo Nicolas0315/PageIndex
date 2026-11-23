@@ -1,0 +1,22 @@
+{
+ "qid": "Q11",
+ "pipeline": "llm_only",
+ "type": "change_count",
+ "law": "不正競争防止法",
+ "gt": 3,
+ "ans": {
+  "count": 5
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0005384,
+ "tokens_in": 1048,
+ "tokens_out": 658,
+ "llm_latency_s": 7.5268988609313965,
+ "wall_s": 7.52714991569519,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"count\": 5}",
+ "model": "haiku"
+}

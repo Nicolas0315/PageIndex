@@ -1,0 +1,32 @@
+{
+ "qid": "Q18",
+ "pipeline": "pi_snap",
+ "type": "change_count",
+ "law": "公益通報者保護法",
+ "gt": 3,
+ "ans": {
+  "count": 3
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 2,
+ "cost_usd": 0.0042269000000000004,
+ "tokens_in": 18014,
+ "tokens_out": 1249,
+ "llm_latency_s": 12.176145315170288,
+ "wall_s": 12.177312135696411,
+ "errors": [],
+ "retrieved": [
+  "R0:第二条",
+  "R1:第二条",
+  "R2:第二条",
+  "R3:第二条",
+  "R4:第二条",
+  "R5:第二条",
+  "R6:第二条",
+  "R7:第二条",
+  "R8:第二条"
+ ],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"count\":3}}",
+ "model": "haiku"
+}

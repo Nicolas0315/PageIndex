@@ -1,0 +1,22 @@
+{
+ "qid": "Q16",
+ "pipeline": "pi_diff",
+ "type": "article_added",
+ "law": "不正競争防止法",
+ "gt": "2026-05-21",
+ "ans": {
+  "date": "2026-05-21"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0006604,
+ "tokens_in": 2813,
+ "tokens_out": 196,
+ "llm_latency_s": 5.521817922592163,
+ "wall_s": 5.5307512283325195,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"date\":\"2026-05-21\"}}",
+ "model": "haiku"
+}

@@ -1,0 +1,22 @@
+{
+ "qid": "Q15",
+ "pipeline": "llm_only",
+ "type": "phrase_introduced",
+ "law": "不正競争防止法",
+ "gt": "2024-04-01",
+ "ans": {
+  "date": "2019-07-01"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0006746,
+ "tokens_in": 1074,
+ "tokens_out": 920,
+ "llm_latency_s": 8.759850025177002,
+ "wall_s": 8.760154724121094,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"date\": \"2019-07-01\"}",
+ "model": "haiku"
+}

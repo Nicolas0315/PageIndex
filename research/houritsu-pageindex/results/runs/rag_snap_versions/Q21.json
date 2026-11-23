@@ -1,0 +1,33 @@
+{
+ "qid": "Q21",
+ "pipeline": "rag_snap_versions",
+ "type": "phrase_introduced",
+ "law": "公益通報者保護法",
+ "gt": "2022-06-01",
+ "ans": {
+  "date": "2015-04-01"
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0011547,
+ "tokens_in": 4922,
+ "tokens_out": 341,
+ "llm_latency_s": 5.672741889953613,
+ "wall_s": 5.674649953842163,
+ "errors": [],
+ "retrieved": [
+  "V0-4:第八条",
+  "V5-8:第十条",
+  "V0-4:第一条",
+  "V0-4:第十条",
+  "V5-8:第十八条",
+  "V5-8:第十三条",
+  "V5-8:第一条",
+  "V0-4:第六条",
+  "V8-8:第二条",
+  "V0-4:第九条"
+ ],
+ "raw_last": "{\"date\": \"2015-04-01\"}",
+ "model": "haiku"
+}

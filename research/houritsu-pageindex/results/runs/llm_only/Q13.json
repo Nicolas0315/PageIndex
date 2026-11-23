@@ -1,0 +1,29 @@
+{
+ "qid": "Q13",
+ "pipeline": "llm_only",
+ "type": "articles_changed_by",
+ "law": "不正競争防止法",
+ "gt": [
+  "第二条",
+  "第十九条"
+ ],
+ "ans": {
+  "articles": [
+   "第2条",
+   "第19条",
+   "第21条"
+  ]
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0012519999999999999,
+ "tokens_in": 1076,
+ "tokens_out": 2074,
+ "llm_latency_s": 14.377488851547241,
+ "wall_s": 14.377915859222412,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"articles\": [\"第2条\", \"第19条\", \"第21条\"]}",
+ "model": "haiku"
+}

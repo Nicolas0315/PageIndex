@@ -1,0 +1,22 @@
+{
+ "qid": "Q03",
+ "pipeline": "llm_only",
+ "type": "change_count",
+ "law": "個人情報保護法",
+ "gt": 2,
+ "ans": {
+  "count": 0
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0007719000000000001,
+ "tokens_in": 1098,
+ "tokens_out": 1105,
+ "llm_latency_s": 9.522170305252075,
+ "wall_s": 9.522968292236328,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"count\": 0}",
+ "model": "haiku"
+}

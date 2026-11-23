@@ -1,0 +1,33 @@
+{
+ "qid": "Q03",
+ "pipeline": "rag_diff",
+ "type": "change_count",
+ "law": "個人情報保護法",
+ "gt": 2,
+ "ans": {
+  "count": 0
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0017961000000000001,
+ "tokens_in": 8424,
+ "tokens_out": 223,
+ "llm_latency_s": 6.451463937759399,
+ "wall_s": 6.6034321784973145,
+ "errors": [],
+ "retrieved": [
+  "D9:第八十八条",
+  "D10:第百十六条",
+  "D10:第四十九条の二",
+  "D10:第四十二条",
+  "D9:第四十九条の二",
+  "D9:第五十八条",
+  "D10:第六十一条",
+  "D15:第十八条",
+  "D9:第四十二条",
+  "D10:第三十四条"
+ ],
+ "raw_last": "{\"count\": 0}",
+ "model": "haiku"
+}

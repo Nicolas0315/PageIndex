@@ -1,0 +1,30 @@
+{
+ "qid": "Q17",
+ "pipeline": "pi_diff",
+ "type": "change_dates",
+ "law": "公益通報者保護法",
+ "gt": [
+  "2021-09-01",
+  "2022-06-01",
+  "2026-11-02"
+ ],
+ "ans": {
+  "dates": [
+   "2021-09-01",
+   "2022-06-01",
+   "2026-11-02"
+  ]
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 1,
+ "cost_usd": 0.0005844,
+ "tokens_in": 2063,
+ "tokens_out": 344,
+ "llm_latency_s": 7.327085018157959,
+ "wall_s": 7.327418088912964,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"dates\": [\"2021-09-01\", \"2022-06-01\", \"2026-11-02\"]}}",
+ "model": "haiku"
+}

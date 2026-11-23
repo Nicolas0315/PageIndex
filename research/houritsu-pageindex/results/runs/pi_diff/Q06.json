@@ -1,0 +1,25 @@
+{
+ "qid": "Q06",
+ "pipeline": "pi_diff",
+ "type": "phrase_introduced",
+ "law": "個人情報保護法",
+ "gt": "2023-04-01",
+ "ans": {
+  "date": "2023-04-01"
+ },
+ "correct": true,
+ "f1": 1.0,
+ "n_calls": 2,
+ "cost_usd": 0.0047791,
+ "tokens_in": 21120,
+ "tokens_out": 1111,
+ "llm_latency_s": 27.80264687538147,
+ "wall_s": 27.804099082946777,
+ "errors": [],
+ "retrieved": [
+  "0199",
+  "0341"
+ ],
+ "raw_last": "{\"action\":\"answer\",\"answer\":{\"date\": \"2023-04-01\"}}",
+ "model": "haiku"
+}

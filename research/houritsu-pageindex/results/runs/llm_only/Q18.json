@@ -1,0 +1,22 @@
+{
+ "qid": "Q18",
+ "pipeline": "llm_only",
+ "type": "change_count",
+ "law": "公益通報者保護法",
+ "gt": 3,
+ "ans": {
+  "count": 1
+ },
+ "correct": false,
+ "f1": 0.0,
+ "n_calls": 1,
+ "cost_usd": 0.0005237,
+ "tokens_in": 1052,
+ "tokens_out": 627,
+ "llm_latency_s": 7.904706001281738,
+ "wall_s": 7.905097961425781,
+ "errors": [],
+ "retrieved": [],
+ "raw_last": "{\"count\": 1}",
+ "model": "haiku"
+}
