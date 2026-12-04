@@ -26,7 +26,7 @@ def highlight_region(
         over the region.
     """
     if isinstance(image, bytes):
-        image = PILImage.open(BytesIO(image))
+        image = PILImage.open(BytesIO(image), formats=("JPEG", "PNG"))
     x0, y0, x1, y1 = map(float, bbox)
     if scale <= 0 or not (0 <= x0 < x1 <= scale and 0 <= y0 < y1 <= scale):
         raise ValueError(f"Invalid bbox for scale {scale}: {bbox}")
